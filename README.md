@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/quickjs_ng) as the `quickjs_ng` feature (`import mcpplibs.mwrap.quickjs_ng;`). This repository and its published packages stay as they are and get no new releases.
+
 # quickjs_ng
 
 > QuickJS-ng, the small embeddable JavaScript engine, through C++23 modules.
