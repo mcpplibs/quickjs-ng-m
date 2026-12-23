@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/quickjs_ng) as the `quickjs_ng` feature (`import mcpplibs.mwrap.quickjs_ng;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`quickjs_ng`](https://github.com/mcpplibs/mwrap/tree/main/modules/quickjs_ng) is maintained; it gets no new releases.
 
 # quickjs_ng
 
